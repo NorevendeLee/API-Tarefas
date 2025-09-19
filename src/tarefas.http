@@ -1,0 +1,46 @@
+### 1. Listar todos os usuários
+GET https://jsonplaceholder.typicode.com/users
+
+### 2. Listar todas as tarefas
+GET https://jsonplaceholder.typicode.com/todos
+
+### 3. Listar tarefas do usuário 1
+GET https://jsonplaceholder.typicode.com/todos?userId=1
+
+### 4. Listar tarefas do usuário 2
+GET https://jsonplaceholder.typicode.com/todos?userId=2
+
+### 5. Listar tarefas do usuário 3
+GET https://jsonplaceholder.typicode.com/todos?userId=3
+
+### 6. Listar tarefas do usuário 4
+GET https://jsonplaceholder.typicode.com/todos?userId=4
+
+### 7. Listar tarefas do usuário 5
+GET https://jsonplaceholder.typicode.com/todos?userId=5
+
+### 8. Listar tarefas do usuário 6
+GET https://jsonplaceholder.typicode.com/todos?userId=6
+
+### 9. Listar tarefas do usuário 7
+GET https://jsonplaceholder.typicode.com/todos?userId=7
+
+### 10. Listar tarefas do usuário 8
+GET https://jsonplaceholder.typicode.com/todos?userId=8
+
+### 11. Listar tarefas do usuário 9
+GET https://jsonplaceholder.typicode.com/todos?userId=9
+
+### 12. Listar tarefas do usuário 10
+GET https://jsonplaceholder.typicode.com/todos?userId=10
+
+### 13. Marcar tarefa como concluída (PATCH) – exemplo id=1
+PATCH https://jsonplaceholder.typicode.com/todos/1
+Content-Type: application/json
+
+{
+  "completed": true
+}
+
+### 14. Excluir tarefa (DELETE) – exemplo id=1
+DELETE https://jsonplaceholder.typicode.com/todos/1
